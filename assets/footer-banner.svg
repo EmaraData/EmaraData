@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" fill="none">
+  <defs>
+    <linearGradient id="fGrad" x1="0" y1="0" x2="1200" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3D0A14" />
+      <stop offset="50%" stop-color="#5B1120" />
+      <stop offset="100%" stop-color="#19060B" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="96" rx="14" fill="url(#fGrad)" stroke="#8E293E" stroke-opacity="0.45" />
+  <text x="36" y="44" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Turning raw operational silos into executive clarity.</text>
+  <text x="36" y="70" fill="#E5C1CA" font-family="Consolas, Menlo, monospace" font-size="12.5">Visit full interactive portfolio → https://emaradata.github.io/</text>
+  <rect x="960" y="28" width="204" height="40" rx="8" fill="#FFFFFF" />
+  <text x="986" y="53" fill="#3D0A14" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Explore Portfolio ↗</text>
+</svg>

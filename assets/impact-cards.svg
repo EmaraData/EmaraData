@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="136" viewBox="0 0 1200 136" fill="none">
+  <!-- Card 1 (Featured Burgundy) -->
+  <rect x="0" y="4" width="286" height="128" rx="12" fill="#5B1120" stroke="#9E2D45" stroke-width="1.5" />
+  <text x="22" y="34" fill="#F5B8C6" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">MANUAL EFFORT CUT</text>
+  <text x="22" y="78" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">-80%</text>
+  <text x="22" y="108" fill="#F2D7DD" font-family="Segoe UI, Arial, sans-serif" font-size="13">Saving ~15 hrs/week via Python ETL</text>
+
+  <!-- Card 2 -->
+  <rect x="304" y="4" width="286" height="128" rx="12" fill="#181214" stroke="#4E212C" stroke-width="1.5" />
+  <rect x="304" y="4" width="286" height="4" rx="2" fill="#9E1B34" />
+  <text x="326" y="34" fill="#E88D9F" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">SQL DELIVERY SPEEDUP</text>
+  <text x="326" y="78" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">+60%</text>
+  <text x="326" y="108" fill="#C9B8BE" font-family="Segoe UI, Arial, sans-serif" font-size="13">Faster weekly data cycles &amp; views</text>
+
+  <!-- Card 3 -->
+  <rect x="608" y="4" width="286" height="128" rx="12" fill="#181214" stroke="#4E212C" stroke-width="1.5" />
+  <rect x="608" y="4" width="286" height="4" rx="2" fill="#9E1B34" />
+  <text x="630" y="34" fill="#E88D9F" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">PROFILES RANKED</text>
+  <text x="630" y="78" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">85,000+</text>
+  <text x="630" y="108" fill="#C9B8BE" font-family="Segoe UI, Arial, sans-serif" font-size="13">KPI scoring across MENA markets</text>
+
+  <!-- Card 4 -->
+  <rect x="912" y="4" width="288" height="128" rx="12" fill="#181214" stroke="#4E212C" stroke-width="1.5" />
+  <rect x="912" y="4" width="288" height="4" rx="2" fill="#9E1B34" />
+  <text x="934" y="34" fill="#E88D9F" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">LIVE RECONCILIATION</text>
+  <text x="934" y="78" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">5 Silos</text>
+  <text x="934" y="108" fill="#C9B8BE" font-family="Segoe UI, Arial, sans-serif" font-size="13">3-way NLP matching &amp; SLA cockpit</text>
+</svg>

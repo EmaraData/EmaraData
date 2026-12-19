@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#19060B" />
+      <stop offset="52%" stop-color="#4A0D1A" />
+      <stop offset="100%" stop-color="#270810" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 150) rotate(90) scale(210 340)">
+      <stop offset="0%" stop-color="#B02442" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#B02442" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="0" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E8647E" />
+      <stop offset="100%" stop-color="#7A182B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Main Card -->
+  <rect width="1200" height="320" rx="18" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="18" fill="url(#glow)" />
+  <rect x="1" y="1" width="1198" height="318" rx="17" stroke="#8E293E" stroke-opacity="0.45" stroke-width="1.5" />
+
+  <!-- Subtle Grid Lines -->
+  <g stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1">
+    <line x1="0" y1="80" x2="1200" y2="80" />
+    <line x1="0" y1="160" x2="1200" y2="160" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="780" y1="0" x2="780" y2="320" />
+    <line x1="920" y1="0" x2="920" y2="320" />
+    <line x1="1060" y1="0" x2="1060" y2="320" />
+  </g>
+
+  <!-- Left Accent Bar -->
+  <rect x="44" y="48" width="5" height="224" rx="2.5" fill="url(#accentBar)" />
+
+  <!-- Top Pill -->
+  <rect x="68" y="48" width="295" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.09" stroke="#F0A3B3" stroke-opacity="0.35" />
+  <circle cx="86" cy="63" r="4.5" fill="#4ADE80" />
+  <text x="100" y="67.5" fill="#F7DCE2" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.2">BI &amp; DATA ANALYST · CAIRO, EGYPT</text>
+
+  <!-- Name & Tagline -->
+  <text x="68" y="138" fill="#FFFFFF" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8">Abdelrahman Emara</text>
+  <text x="68" y="178" fill="#F2CED6" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="500">Architecting automated data pipelines, dimensional SQL models</text>
+  <text x="68" y="206" fill="#F2CED6" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="500">&amp; executive BI systems for C-level stakeholders.</text>
+
+  <!-- Bottom Role / Enterprise Strip -->
+  <rect x="68" y="234" width="600" height="38" rx="8" fill="#140408" fill-opacity="0.55" stroke="#8E293E" stroke-opacity="0.45" />
+  <text x="84" y="257.5" fill="#FF9EB2" font-family="Consolas, Menlo, monospace" font-size="12.5" font-weight="700">GRAND COMMUNITY</text>
+  <text x="218" y="257.5" fill="#D4B8C0" font-family="Segoe UI, Arial, sans-serif" font-size="13">· Enterprise BI for Starbucks, Domino’s Pizza &amp; B. Laban</text>
+
+  <!-- Right Side Data Pipeline Visual -->
+  <g transform="translate(760, 48)">
+    <rect x="0" y="0" width="392" height="224" rx="14" fill="#120408" fill-opacity="0.65" stroke="#9E2D45" stroke-opacity="0.45" />
+    <text x="20" y="28" fill="#E899AA" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">SYSTEM ARCHITECTURE // LIVE</text>
+
+    <!-- Silo Nodes -->
+    <rect x="20" y="46" width="150" height="34" rx="6" fill="#5B1120" fill-opacity="0.7" stroke="#C84662" stroke-opacity="0.45" />
+    <text x="32" y="67" fill="#FFFFFF" font-family="Consolas, Menlo, monospace" font-size="11.5">WhatsApp &amp; Sheets</text>
+
+    <rect x="20" y="92" width="150" height="34" rx="6" fill="#5B1120" fill-opacity="0.7" stroke="#C84662" stroke-opacity="0.45" />
+    <text x="32" y="113" fill="#FFFFFF" font-family="Consolas, Menlo, monospace" font-size="11.5">SQL Server &amp; Cloud</text>
+
+    <rect x="20" y="138" width="150" height="34" rx="6" fill="#5B1120" fill-opacity="0.7" stroke="#C84662" stroke-opacity="0.45" />
+    <text x="32" y="159" fill="#FFFFFF" font-family="Consolas, Menlo, monospace" font-size="11.5">Python ETL + Parquet</text>
+
+    <!-- Connectors -->
+    <path d="M170 63 H205 V110 H232" stroke="#E8647E" stroke-width="1.8" fill="none" />
+    <path d="M170 109 H232" stroke="#E8647E" stroke-width="1.8" fill="none" />
+    <path d="M170 155 H205 V110" stroke="#E8647E" stroke-width="1.8" fill="none" />
+
+    <!-- Core Output Node -->
+    <rect x="232" y="54" width="140" height="112" rx="10" fill="#7A182B" stroke="#FF8DA3" stroke-opacity="0.6" stroke-width="1.5" />
+    <text x="248" y="82" fill="#FFD6DF" font-family="Consolas, Menlo, monospace" font-size="10.5" font-weight="700">EXECUTIVE BI</text>
+    <text x="248" y="106" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Power BI</text>
+    <text x="248" y="126" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Streamlit</text>
+    <text x="248" y="148" fill="#F2B8C6" font-family="Consolas, Menlo, monospace" font-size="11">DAX · SLA · KPIs</text>
+
+    <!-- Bottom Sparkline Bar -->
+    <text x="20" y="203" fill="#BFA3AC" font-family="Consolas, Menlo, monospace" font-size="11">emaradata.github.io</text>
+    <polyline points="232,202 256,196 280,199 306,188 332,192 370,180" stroke="#4ADE80" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>
